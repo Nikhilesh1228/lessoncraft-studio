@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "AI-powered K-12 curriculum and lesson design studio focused on educator UX clarity, Redux Toolkit state history, Apollo GraphQL sync, and accessible React architecture.",
+  "homepage": "https://lessoncraft-studio.vercel.app",
   "author": "Nikhilesh Sriram Ruthala <237797497+Nikhilesh1228@users.noreply.github.com>",
   "license": "MIT",
   "repository": {

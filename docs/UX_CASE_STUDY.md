@@ -1,6 +1,7 @@
 # UI/UX Design Case Study: LessonCraft Studio
 
-**Designer & Frontend Engineer:** Nikhilesh Sriram Ruthala (`Nikhilesh1228`)
+**Designer & Frontend Engineer:** Nikhilesh Sriram Ruthala (`Nikhilesh1228`)  
+**Live App:** [https://lessoncraft-studio.vercel.app](https://lessoncraft-studio.vercel.app)
 
 ## 1. Problem Statement
 K–12 educators spend over 50 hours per week juggling fragmented lesson documents, curriculum standards spreadsheets, rubric grids, and disconnected AI chat tools. Existing tools force frequent tab switching and provide little safety when reorganizing multi-step lessons.

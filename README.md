@@ -1,6 +1,7 @@
 # LessonCraft Studio — AI-Assisted Curriculum & UI/UX Workspace
 
-**Author:** Nikhilesh Sriram Ruthala ([Nikhilesh1228](https://github.com/Nikhilesh1228))
+**Author:** Nikhilesh Sriram Ruthala ([Nikhilesh1228](https://github.com/Nikhilesh1228))  
+**Live Demo:** [https://lessoncraft-studio.vercel.app](https://lessoncraft-studio.vercel.app)
 
 LessonCraft Studio is a calm, educator-first **K–12 curriculum and lesson design workspace** built with **React 18, TypeScript, Redux Toolkit, Apollo Client (GraphQL), and Vite**. It demonstrates how thoughtful UI/UX craft, Human-in-the-Loop AI, and modular frontend architecture can reduce teacher planning friction and cognitive overload.
 
